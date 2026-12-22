@@ -84,7 +84,7 @@ confirmed from the available telemetry.
 
 ## Investigation Report
 
-[View Full Investigation Report](MTS_1354_Compromised_Account.pdf)
+[View Full Investigation Report](ID%201354%20Hands-on%20keyboard%20attack%20was%20launched%20from%20a%20compromised%20account%20%28attack%20disruption%29.pdf)
 
 ## Disclaimer
 
